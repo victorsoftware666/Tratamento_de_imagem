@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    width: 100%;
+}
+
+header{
+    width: 100%;
+    height: 90px;
+    background-color: #EC7000;
+}
+
+h1{
+    color: #f0f0f0;
+}
+
+p{
+    font-size: 1.5rem;
+}
+
+section, header, .pai, .cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pai{
+    width: 1000px;
+}
+
+.cards{
+    width: 300px;
+    height: 400px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    padding: 5px;
+    margin: 8px;
+}
+
+.blur{
+    filter: blur(5px);
+}
+
+.brightness{
+    filter: brightness(0%);
+}
+
+.contrast{
+    filter: contrast(0);
+}
+
+.drop-shadow{
+    filter: drop-shadow(3px 3px 3px #000);
+}
+
+.grayscale{
+    filter: grayscale(100%);
+}
+
+.invert{
+    filter: invert(100%);
+}
+.mask {
+    width: 0px;
+    height: 0px;
+    position: absolute;
+  }
+
+.mask1 {
+    clip-path: circle();
+  }
+
+.mask3 {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+  }
+  
+  #mask4 {
+    clip-path: url(#svgMask1);
+  }
+
+  #mask5 {
+    clip-path: url(#svgMask2);
+  }
+  
+  #mask6 {
+    clip-path: url(#svgMask3);
+  }
+  
+
+.pai img{
+    max-width: 255px;
+}
